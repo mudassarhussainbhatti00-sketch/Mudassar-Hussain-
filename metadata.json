@@ -1,0 +1,6 @@
+{
+  "name": "Asan Bill Maker",
+  "description": "Ek asan app jis mein chezo ki price set kar sakye, total bill generate kar sakye or use PDF mein share kar sakye.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
